@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>टर्म इंश्योरेंस मास्टरक्लास</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-light: #dbeafe;
+            --success: #059669;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --bg: #f8fafc;
+            --white: #ffffff;
+            --gold: #ca8a04;
+        }
+
+        body {
+            font-size: 18px; 
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: var(--text-main);
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: 
+                linear-gradient(rgba(248, 250, 252, 0.85), rgba(248, 250, 252, 0.85)), 
+                url('https://images.unsplash.com/photo-1454165833767-027ffea9e77b?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        p {
+            font-size: 1.1rem; 
+            margin-bottom: 1.5rem;
+        }
+
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 2rem; }
+        
+        .wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+
+        .hero-section h1 {
+            text-align: left;
+            margin-top: 0;
+            padding-left: 10px;
+        }
+
+        .q-box {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            padding: 35px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .option-label {
+            display: flex;
+            align-items: center;
+            padding: 18px 25px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 1.15rem;
+            margin-top: 5px;
+        }
+
+        .option-label:hover { border-color: var(--primary); background: #f1f5f9; }
+        input[type="radio"] { margin-right: 12px; transform: scale(1.2); }
+
+        .progress-container {
+            background: #e2e8f0;
+            height: 8px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+
+        .progress-fill {
+            background: var(--primary);
+            height: 100%;
+            width: 0%;
+            border-radius: 4px;
+            transition: 0.4s ease;
+        }
+
+        .btn-submit {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 16px;
+            width: 100%;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper" id="quiz-page">
+    <div class="hero-section">
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> मुख्य हब पर वापस जाएं</a>
+        
+        <h1>टर्म इंश्योरेंस</h1>
+        <h2>महत्वपूर्ण जानकारी</h2>
+        <p>टर्म इंश्योरेंस जीवन बीमा का सबसे सरल और सस्ता रूप है। यह वर्षों की एक विशिष्ट "अवधि" (Term) के लिए कवरेज प्रदान करता है। यदि इस अवधि के दौरान बीमित व्यक्ति की मृत्यु हो जाती है, तो नामांकित व्यक्तियों (Beneficiaries) को मृत्यु लाभ का भुगतान किया जाता है। अन्य योजनाओं के विपरीत, यह एक शुद्ध सुरक्षा योजना है जिसमें मैच्योरिटी पर कोई पैसा वापस नहीं मिलता।</p>
+    </div>
+
+    <h2>टर्म इंश्योरेंस क्या है?</h2>
+    <p>टर्म इंश्योरेंस बहुत कम कीमत पर उच्च वित्तीय सुरक्षा प्रदान करने के लिए बनाया गया है। इसे अक्सर "शुद्ध जीवन बीमा" कहा जाता है क्योंकि इसका एकमात्र उद्देश्य आपकी अनुपस्थिति में आपके परिवार के वित्तीय भविष्य की रक्षा करना है। चूंकि इसमें कोई निवेश घटक या "कैश वैल्यू" नहीं होती है, इसलिए इसका प्रीमियम स्थायी जीवन बीमा पॉलिसियों की तुलना में काफी सस्ता होता है।</p>
+    
+    
+
+    <h2>टर्म इंश्योरेंस का मुख्य उद्देश्य</h2>
+    <p>इसका प्राथमिक लक्ष्य <b>आय प्रतिस्थापन (Income Replacement)</b> है। यह सुनिश्चित करता है कि यदि घर का मुख्य कमाने वाला व्यक्ति नहीं रहता है, तो परिवार होम लोन चुका सके, कर्ज खत्म कर सके और अपना जीवन स्तर बनाए रख सके। यह जीवन के एक विशिष्ट चरण के लिए सुरक्षा कवच के रूप में कार्य करता है, जैसे बच्चों की परवरिश या कर्ज चुकाने के दौरान।</p>
+
+    <h2>टर्म इंश्योरेंस के लाभ</h2>
+    
+    <h3>कम प्रीमियम में बड़ा कवर</h3>
+    <p>टर्म इंश्योरेंस का सबसे बड़ा फायदा इसकी सामर्थ्य (Affordability) है। आप अपेक्षाकृत कम मासिक प्रीमियम पर एक बड़ी बीमा राशि (जैसे ₹1 करोड़) सुरक्षित कर सकते हैं, जिससे यह युवाओं और परिवारों के लिए सुलभ हो जाता है।</p>
+
+    <h3>सरलता और पारदर्शिता</h3>
+    <p>इसमें कोई जटिल निवेश रणनीति या छिपे हुए शुल्क नहीं होते हैं। अनुबंध सीधा है: आप प्रीमियम का भुगतान करते हैं, और बीमा कंपनी कवर प्रदान करती है। इसे समझना और प्रबंधित करना आसान है।</p>
+
+    <h3>गंभीर बीमारी और विकलांगता राइडर्स</h3>
+    <p>कई टर्म प्लान आपको 'राइडर्स' जोड़ने की सुविधा देते हैं। यदि आपको किसी गंभीर बीमारी का पता चलता है या आप स्थायी विकलांगता का शिकार होते हैं, तो पॉलिसी इलाज के खर्च और आय के नुकसान को कवर करने के लिए भुगतान प्रदान कर सकती है।</p>
+
+    <h3>कर लाभ (Tax Benefits)</h3>
+    <p>अन्य जीवन बीमा की तरह, टर्म इंश्योरेंस के लिए भुगतान किया गया प्रीमियम आयकर अधिनियम की धारा 80C के तहत कटौती के योग्य होता है, और परिवार को मिलने वाला अंतिम भुगतान आमतौर पर कर-मुक्त होता है।</p>
+
+    <h2>सही टर्म प्लान का चुनाव कैसे करें?</h2>
+    <h3>कवरेज राशि का आकलन करें</h3>
+    <p>एक सामान्य नियम यह है कि आपके पास आपकी वार्षिक आय का 10 से 15 गुना बीमा कवर होना चाहिए। यह सुनिश्चित करता है कि आपके परिवार के पास भविष्य की महंगाई और बड़े लक्ष्यों को पूरा करने के लिए पर्याप्त पैसा हो।</p>
+
+    <h3>सही पॉलिसी अवधि चुनें</h3>
+    <p>आदर्श रूप से, आपका टर्म प्लान आपकी सेवानिवृत्ति की आयु तक या तब तक चलना चाहिए जब तक आपकी बड़ी वित्तीय देनदारियां (जैसे होम लोन) पूरी न हो जाएं।</p>
+
+    <div class="progress-container"><div class="progress-fill" id="p-bar"></div></div>
+    <label><b>सर्टिफिकेट प्राप्त करने के लिए कम से कम 3 सही उत्तर दें</b></label>
+    
+    <input type="text" id="studentName" placeholder="अपना नाम दर्ज करें..." style="width:100%; padding:12px; margin: 8px 0 25px 0; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box;">
+
+    <form id="insuranceQuiz">
+        <div class="q-box">
+            <span><b>1. यदि पॉलिसीधारक मानक टर्म प्लान की अवधि पूरी होने तक जीवित रहता है, तो क्या होता है?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q1" value="correct" onclick="updateProgress()"> पॉलिसी समाप्त हो जाती है और कोई पैसा वापस नहीं मिलता</label>
+                <label class="option-label"><input type="radio" name="q1" value="wrong" onclick="updateProgress()"> बीमा कंपनी बोनस का भुगतान करती है</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>2. टर्म इंश्योरेंस आमतौर पर एंडोमेंट प्लान से सस्ता क्यों होता है?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q2" value="wrong" onclick="updateProgress()"> क्योंकि इसमें ब्याज दर अधिक होती है</label>
+                <label class="option-label"><input type="radio" name="q2" value="correct" onclick="updateProgress()"> यह बिना किसी निवेश घटक के केवल शुद्ध सुरक्षा प्रदान करता है</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>3. "गंभीर बीमारी" (Critical Illness) राइडर का मुख्य उद्देश्य क्या है?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q3" value="correct" onclick="updateProgress()"> कैंसर जैसी गंभीर बीमारी होने पर एकमुश्त राशि का भुगतान</label>
+                <label class="option-label"><input type="radio" name="q3" value="wrong" onclick="updateProgress()"> नियमित अस्पताल जांच के खर्च को कवर करना</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>4. टर्म प्लान के लिए आदर्श बीमा राशि (Sum Assured) कितनी होनी चाहिए?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q4" value="wrong" onclick="updateProgress()"> हर किसी के लिए ठीक ₹10,000</label>
+                <label class="option-label"><input type="radio" name="q4" value="correct" onclick="updateProgress()"> आपकी वार्षिक आय का 10-15 गुना</label>
+            </div>
+        </div>
+        
+        <button type="button" class="btn-submit" onclick="evaluateQuiz()">सबमिट करें</button>
+    </form>
+</div>
+
+<script>
+    function updateProgress() {
+        const total = 4;
+        const checked = document.querySelectorAll('input[type="radio"]:checked').length;
+        document.getElementById('p-bar').style.width = (checked / total * 100) + "%";
+    }
+
+    function evaluateQuiz() {
+        const name = document.getElementById('studentName').value;
+        if (!name.trim()) { 
+            alert("कृपया पहले अपना नाम दर्ज करें!"); 
+            return; 
+        }
+
+        let score = 0;
+        const form = new FormData(document.getElementById('insuranceQuiz'));
+        for (let value of form.values()) {
+            if (value === "correct") score++;
+        }
+
+        if (score >= 3) {
+            localStorage.setItem("certName", name);
+            localStorage.setItem("certDate", new Date().toLocaleDateString());
+            window.location.href = "certificate.html"; 
+        } else {
+            alert(`आपका स्कोर ${score}/4 है। सर्टिफिकेट प्राप्त करने के लिए आपको कम से कम 3 सही उत्तरों की आवश्यकता है।`);
+        }
+    }
+</script>
+
+</body>
+</html>

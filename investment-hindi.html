@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>इन्वेस्टमेंट मास्टरक्लास - निवेश की समझ</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-light: #dbeafe;
+            --success: #059669;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --bg: #f8fafc;
+            --white: #ffffff;
+            --gold: #ca8a04;
+        }
+
+        body {
+            font-size: 18px; 
+            font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+            color: var(--text-main);
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: 
+                linear-gradient(rgba(248, 250, 252, 0.85), rgba(248, 250, 252, 0.85)), 
+                url('https://images.unsplash.com/photo-1611974714013-3c8c0d088abd?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        p {
+            font-size: 1.1rem; 
+            margin-bottom: 1.5rem;
+        }
+
+        h1 { font-size: 2.5rem; color: var(--primary); }
+        h2 { font-size: 2rem; border-bottom: 2px solid var(--primary-light); padding-bottom: 10px; }
+        
+        .wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+
+        .hero-section h1 {
+            text-align: left;
+            margin-top: 0;
+            padding-left: 10px;
+        }
+
+        .q-box {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            padding: 35px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .option-label {
+            display: flex;
+            align-items: center;
+            padding: 18px 25px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 1.15rem;
+            margin-top: 8px;
+        }
+
+        .option-label:hover { border-color: var(--primary); background: #f1f5f9; }
+        input[type="radio"] { margin-right: 12px; transform: scale(1.2); }
+
+        .progress-container {
+            background: #e2e8f0;
+            height: 10px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+
+        .progress-fill {
+            background: var(--primary);
+            height: 100%;
+            width: 0%;
+            border-radius: 5px;
+            transition: 0.4s ease;
+        }
+
+        .btn-submit {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 16px;
+            width: 100%;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
+        }
+        .back-btn { text-decoration: none; color: var(--primary); font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<div class="wrapper" id="quiz-page">
+    <div class="hero-section">
+        <a href="index.html" class="back-btn">← वापस जाएँ</a>
+        
+        <h1>इन्वेस्टमेंट रणनीतियाँ (Investment Strategies)</h1>
+        <h2>जानकारी</h2>
+        <p>निवेश (Investment) आय या लाभ उत्पन्न करने की उम्मीद के साथ संसाधनों, आमतौर पर धन, को आवंटित करने का कार्य है। बचत के विपरीत, जिसमें केवल पैसा अलग रखा जाता है, निवेश में अपनी पूंजी को स्टॉक, बॉन्ड या रियल इस्टेट जैसी संपत्तियों में लगाया जाता है ताकि समय के साथ आपकी संपत्ति बढ़ सके।</p>
+    </div>
+
+    <h2>निवेश क्या है?</h2>
+    <p>निवेश का मूल उद्देश्य अपने पैसे को महंगाई (Inflation) की तुलना में तेज़ी से बढ़ाना है। महंगाई हर साल आपकी क्रय शक्ति को कम करती है; यदि आपका पैसा सामान्य बैंक खाते में पड़ा है, तो उसका मूल्य वास्तव में कम हो सकता है। निवेश करके, आप उच्च रिटर्न प्राप्त करने का लक्ष्य रखते हैं जो लंबी अवधि में संपत्ति का निर्माण करता है।</p>
+    
+    <h2>कंपाउंडिंग की शक्ति (Power of Compounding)</h2>
+    <p>कंपाउंडिंग को अक्सर "दुनिया का आठवां अजूबा" कहा जाता है। यह तब होता है जब आपके निवेश से होने वाली कमाई को वापस निवेश किया जाता है ताकि वह खुद की और कमाई कर सके। लंबी अवधि में, यह छोटे निवेश को भी बड़ी धनराशि में बदल सकता है।</p>
+
+    <h2>निवेश के मुख्य प्रकार</h2>
+    
+    <h3>इक्विटी (स्टॉक्स)</h3>
+    <p>किसी कंपनी के शेयर खरीदना। यह उच्च रिटर्न की संभावना देता है लेकिन इसमें जोखिम भी अधिक होता है क्योंकि बाजार की कीमतें कम समय में काफी बदल सकती हैं।</p>
+
+    <h3>फिक्स्ड इनकम (बॉन्ड्स)</h3>
+    <p>नियमित ब्याज भुगतान के बदले में एक निश्चित अवधि के लिए सरकार या निगम को पैसा उधार देना। इसे आम तौर पर स्टॉक्स की तुलना में कम जोखिम भरा माना जाता है।</p>
+
+    <h3>म्यूचुअल फंड और ETFs</h3>
+    <p>ये आपको पेशेवरों द्वारा प्रबंधित स्टॉक्स या बॉन्ड्स के विविध पोर्टफोलियो में अन्य निवेशकों के साथ पैसा लगाने की सुविधा देते हैं। विविधीकरण (Diversification) के कारण इसमें जोखिम कम हो जाता है।</p>
+
+    <h3>रियल इस्टेट</h3>
+    <p>किराये की आय अर्जित करने या संपत्ति के मूल्य में वृद्धि से लाभ कमाने के लिए भौतिक संपत्ति में निवेश करना।</p>
+
+    <h2>सफलता के प्रमुख सिद्धांत</h2>
+    <h3>एसेट एलोकेशन (Asset Allocation)</h3>
+    <p>यह आपके निवेश को विभिन्न श्रेणियों में विभाजित करने की प्रक्रिया है। इसका लक्ष्य आपकी उम्र और वित्तीय लक्ष्यों के आधार पर जोखिम और रिटर्न के बीच संतुलन बनाना है।</p>
+
+    <h3>विविधीकरण (Diversification)</h3>
+    <p>अपने निवेश को अलग-अलग जगहों पर फैलाने का अभ्यास ताकि किसी एक संपत्ति में घाटा होने पर आपका पूरा पैसा न डूबे। "अपने सभी अंडे एक ही टोकरी में न रखें।"</p>
+
+    <div class="progress-container"><div class="progress-fill" id="p-bar"></div></div>
+    <label><b>सर्टिफिकेट पाने के लिए 4 में से 3 अंक प्राप्त करें</b></label>
+    
+    <input type="text" id="studentName" placeholder="अपना नाम यहाँ लिखें..." style="width:100%; padding:12px; margin: 8px 0 25px 0; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box;">
+
+    <form id="investmentQuiz">
+        <div class="q-box">
+            <span><b>1. निवेश में 'विविधीकरण' (Diversification) का क्या अर्थ है?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q1" value="correct" onclick="updateProgress()"> जोखिम कम करने के लिए अलग-अलग संपत्तियों में पैसा फैलाना</label>
+                <label class="option-label"><input type="radio" name="q1" value="wrong" onclick="updateProgress()"> अपना सारा पैसा एक ही स्टॉक में लगाना</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>2. 20 वर्षों में इनमें से किसमें सबसे अधिक रिटर्न मिलने की संभावना है?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q2" value="wrong" onclick="updateProgress()"> एक साधारण बचत खाता</label>
+                <label class="option-label"><input type="radio" name="q2" value="correct" onclick="updateProgress()"> इक्विटी (स्टॉक्स) का एक विविध पोर्टफोलियो</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>3. 'महंगाई' (Inflation) आपके पैसे पर क्या प्रभाव डालती है?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q3" value="correct" onclick="updateProgress()"> यह समय के साथ आपके पैसे की क्रय शक्ति को कम करती है</label>
+                <label class="option-label"><input type="radio" name="q3" value="wrong" onclick="updateProgress()"> यह आपके पास मौजूद नकदी की कीमत बढ़ाती है</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>4. 'कंपाउंडिंग' (Compounding) का क्या लाभ है?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q4" value="wrong" onclick="updateProgress()"> इससे आपको कभी टैक्स नहीं देना पड़ता</label>
+                <label class="option-label"><input type="radio" name="q4" value="correct" onclick="updateProgress()"> आपको ब्याज पर ब्याज मिलता है, जिससे पैसा तेज़ी से बढ़ता है</label>
+            </div>
+        </div>
+        
+        <button type="button" class="btn-submit" onclick="evaluateQuiz()">सबमिट करें</button>
+    </form>
+</div>
+
+<script>
+    function updateProgress() {
+        const total = 4;
+        const checked = document.querySelectorAll('input[type="radio"]:checked').length;
+        document.getElementById('p-bar').style.width = (checked / total * 100) + "%";
+    }
+
+    function evaluateQuiz() {
+        const name = document.getElementById('studentName').value;
+        if (!name.trim()) { 
+            alert("कृपया पहले अपना नाम लिखें!"); 
+            return; 
+        }
+
+        let score = 0;
+        const form = new FormData(document.getElementById('investmentQuiz'));
+        for (let value of form.values()) {
+            if (value === "correct") score++;
+        }
+
+        if (score >= 3) {
+            localStorage.setItem("certName", name);
+            localStorage.setItem("certDate", new Date().toLocaleDateString('hi-IN'));
+            alert(`बधाई हो ${name}! आपने ${score}/4 अंक प्राप्त किए हैं।`);
+            window.location.href = "certificate.html"; 
+        } else {
+            alert(`आपका स्कोर ${score}/4 है। सर्टिफिकेट के लिए कम से कम 3 सही उत्तर चाहिए। फिर से प्रयास करें।`);
+        }
+    }
+</script>
+
+</body>
+</html>

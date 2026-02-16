@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>टर्म इन्शुरन्स मास्टरक्लास</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-light: #dbeafe;
+            --success: #059669;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --bg: #f8fafc;
+            --white: #ffffff;
+            --gold: #ca8a04;
+        }
+
+        body {
+            font-size: 18px; 
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: var(--text-main);
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: 
+                linear-gradient(rgba(248, 250, 252, 0.85), rgba(248, 250, 252, 0.85)), 
+                url('https://images.unsplash.com/photo-1454165833767-027ffea9e77b?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        p {
+            font-size: 1.1rem; 
+            margin-bottom: 1.5rem;
+        }
+
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 2rem; }
+        
+        .wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+
+        .hero-section h1 {
+            text-align: left;
+            margin-top: 0;
+            padding-left: 10px;
+        }
+
+        .q-box {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            padding: 35px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .option-label {
+            display: flex;
+            align-items: center;
+            padding: 18px 25px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 1.15rem;
+            margin-top: 5px;
+        }
+
+        .option-label:hover { border-color: var(--primary); background: #f1f5f9; }
+        input[type="radio"] { margin-right: 12px; transform: scale(1.2); }
+
+        .progress-container {
+            background: #e2e8f0;
+            height: 8px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+
+        .progress-fill {
+            background: var(--primary);
+            height: 100%;
+            width: 0%;
+            border-radius: 4px;
+            transition: 0.4s ease;
+        }
+
+        .btn-submit {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 16px;
+            width: 100%;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper" id="quiz-page">
+    <div class="hero-section">
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> मुख्य हबवर परत जा</a>
+        
+        <h1>टर्म इन्शुरन्स (मुदत विमा)</h1>
+        <h2>महत्त्वाची माहिती</h2>
+        <p>टर्म इन्शुरन्स हा जीवन विम्याचा सर्वात सोपा आणि स्वस्त प्रकार आहे. हे ठराविक वर्षांच्या "मुदतीसाठी" (Term) कव्हरेज प्रदान करते. जर या कालावधीत विमा उतरवलेल्या व्यक्तीचा मृत्यू झाला, तर लाभार्थ्यांना मृत्यू लाभ (Death Benefit) दिला जातो. इतर योजनांप्रमाणे, यात मॅच्युरिटी व्हॅल्यू किंवा पैसे परत मिळण्याची सोय नसते; हा एक 'शुद्ध संरक्षण' प्लॅन आहे.</p>
+    </div>
+
+    <h2>टर्म इन्शुरन्स म्हणजे काय?</h2>
+    <p>टर्म इन्शुरन्स कमी खर्चात जास्त आर्थिक संरक्षण देण्यासाठी तयार केला आहे. याला अनेकदा "प्युअर लाईफ इन्शुरन्स" म्हटले जाते कारण याचा एकमेव उद्देश तुमच्या अनुपस्थितीत तुमच्या कुटुंबाचे आर्थिक भविष्य सुरक्षित करणे हा आहे. यात कोणतीही गुंतवणूक नसल्यामुळे, याचे प्रीमियम इतर विम्याच्या तुलनेत खूपच स्वस्त असतात.</p>
+    
+    
+
+    <h2>टर्म इन्शुरन्सचा मुख्य उद्देश</h2>
+    <p>याचा प्राथमिक उद्देश <b>उत्पन्न प्रतिस्थापन (Income Replacement)</b> हा आहे. हे सुनिश्चित करते की कुटुंबातील कमावती व्यक्ती नसल्यास, कुटुंब गृहकर्ज फेडू शकेल, देणी पूर्ण करू शकेल आणि त्यांची जीवनशैली टिकवून ठेवू शकेल. हे मुलांचे शिक्षण किंवा कर्ज फेडेपर्यंतच्या आयुष्यातील महत्त्वाच्या टप्प्यांसाठी एक सुरक्षित कवच म्हणून काम करते.</p>
+
+    <h2>टर्म इन्शुरन्सचे फायदे</h2>
+    
+    <h3>कमी प्रीमियममध्ये मोठे कव्हरेज</h3>
+    <p>याचा सर्वात मोठा फायदा म्हणजे परवडणारी किंमत. तुम्ही कमी मासिक प्रीमियमवर मोठी विमा रक्कम (उदा. १ कोटी रुपये) सुरक्षित करू शकता, ज्यामुळे तरुण व्यावसायिक आणि कुटुंबांसाठी हा एक उत्तम पर्याय ठरतो.</p>
+
+    <h3>साधेपणा आणि पारदर्शकता</h3>
+    <p>यात कोणतीही गुंतागुंतीची गुंतवणूक किंवा छुपे शुल्क नसतात. तुम्ही प्रीमियम भरता आणि विमा कंपनी संरक्षण देते. यामुळे हे समजून घेणे आणि व्यवस्थापित करणे सोपे जाते.</p>
+
+    <h3>गंभीर आजार आणि अपंगत्व रायडर्स</h3>
+    <p>अनेक टर्म प्लॅन्समध्ये तुम्ही 'रायडर्स' जोडू शकता. जर एखाद्या गंभीर आजाराचे निदान झाले किंवा कायमचे अपंगत्व आले, तर पॉलिसी उपचारांच्या खर्चासाठी आणि उत्पन्नाच्या नुकसानीसाठी आर्थिक मदत देऊ शकते.</p>
+
+    <h3>कर सवलत (Tax Benefits)</h3>
+    <p>इतर जीवन विम्याप्रमाणेच, टर्म इन्शुरन्ससाठी भरलेला प्रीमियम आयकर कायदा कलम 80C अंतर्गत वजावटीसाठी पात्र असतो आणि कुटुंबाला मिळणारी विम्याची रक्कम सामान्यतः करमुक्त असते.</p>
+
+    <h2>योग्य टर्म प्लॅन कसा निवडावा?</h2>
+    <h3>विमा रकमेचे आकलन करा</h3>
+    <p>साधारणपणे तुमच्या वार्षिक उत्पन्नाच्या १० ते १५ पट विमा कवच असणे आवश्यक आहे. यामुळे भविष्यातील महागाई आणि महत्त्वाची उद्दिष्टे पूर्ण करण्यासाठी तुमच्या कुटुंबाकडे पुरेसा निधी उपलब्ध राहील.</p>
+
+    <h3>योग्य मुदत निवडा</h3>
+    <p>तुमचा टर्म प्लॅन तुमच्या निवृत्तीच्या वयापर्यंत किंवा तुमची सर्व मोठी आर्थिक देणी (उदा. होम लोन) पूर्ण होईपर्यंत असावा.</p>
+
+    <div class="progress-container"><div class="progress-fill" id="p-bar"></div></div>
+    <label><b>प्रमाणपत्र मिळवण्यासाठी किमान ३ प्रश्नांची अचूक उत्तरे द्या</b></label>
+    
+    <input type="text" id="studentName" placeholder="तुमचे नाव टाका..." style="width:100%; padding:12px; margin: 8px 0 25px 0; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box;">
+
+    <form id="insuranceQuiz">
+        <div class="q-box">
+            <span><b>१. जर पॉलिसीधारक मुदत संपल्यानंतरही जिवंत राहिला तर काय होते?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q1" value="correct" onclick="updateProgress()"> पॉलिसी संपते आणि कोणतेही पैसे परत मिळत नाहीत</label>
+                <label class="option-label"><input type="radio" name="q1" value="wrong" onclick="updateProgress()"> विमा कंपनी बोनस देते</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>२. टर्म इन्शुरन्स एंडोमेंट प्लॅनपेक्षा स्वस्त का असतो?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q2" value="wrong" onclick="updateProgress()"> कारण यात व्याजदर जास्त असतो</label>
+                <label class="option-label"><input type="radio" name="q2" value="correct" onclick="updateProgress()"> कारण यात गुंतवणुकीशिवाय केवळ शुद्ध संरक्षण दिले जाते</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>३. "क्रिटिकल इलनेस" (गंभीर आजार) रायडरचा मुख्य उद्देश काय आहे?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q3" value="correct" onclick="updateProgress()"> कॅन्सरसारख्या गंभीर आजाराचे निदान झाल्यास आर्थिक मदत मिळणे</label>
+                <label class="option-label"><input type="radio" name="q3" value="wrong" onclick="updateProgress()"> नियमित हॉस्पिटल चेकअपसाठी खर्च मिळणे</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>४. टर्म प्लॅनसाठी आदर्श विमा रक्कम (Sum Assured) किती असावी?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q4" value="wrong" onclick="updateProgress()"> प्रत्येकासाठी फक्त १०,००० रुपये</label>
+                <label class="option-label"><input type="radio" name="q4" value="correct" onclick="updateProgress()"> तुमच्या वार्षिक उत्पन्नाच्या १०-१५ पट</label>
+            </div>
+        </div>
+        
+        <button type="button" class="btn-submit" onclick="evaluateQuiz()">सबमिट करा</button>
+    </form>
+</div>
+
+<script>
+    function updateProgress() {
+        const total = 4;
+        const checked = document.querySelectorAll('input[type="radio"]:checked').length;
+        document.getElementById('p-bar').style.width = (checked / total * 100) + "%";
+    }
+
+    function evaluateQuiz() {
+        const name = document.getElementById('studentName').value;
+        if (!name.trim()) { 
+            alert("कृपया प्रथम तुमचे नाव टाका!"); 
+            return; 
+        }
+
+        let score = 0;
+        const form = new FormData(document.getElementById('insuranceQuiz'));
+        for (let value of form.values()) {
+            if (value === "correct") score++;
+        }
+
+        if (score >= 3) {
+            localStorage.setItem("certName", name);
+            localStorage.setItem("certDate", new Date().toLocaleDateString());
+            window.location.href = "certificate.html"; 
+        } else {
+            alert(`तुमचा स्कोर ${score}/4 आहे. प्रमाणपत्र मिळवण्यासाठी तुम्हाला किमान ३ उत्तरे बरोबर देणे आवश्यक आहे.`);
+        }
+    }
+</script>
+
+</body>
+</html>

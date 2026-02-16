@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ମ୍ୟୁଚୁଆଲ୍ ଫଣ୍ଡ୍ ମାଷ୍ଟରକ୍ଲାସ୍</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-light: #dbeafe;
+            --success: #059669;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --bg: #f8fafc;
+            --white: #ffffff;
+            --gold: #ca8a04;
+        }
+
+        body {
+            font-size: 18px; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-main);
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: 
+                linear-gradient(rgba(248, 250, 252, 0.85), rgba(248, 250, 252, 0.85)), 
+                url('https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        p {
+            font-size: 1.1rem; 
+            margin-bottom: 1.5rem;
+        }
+
+        h1 { font-size: 2.5rem; color: var(--primary); }
+        h2 { font-size: 2rem; border-bottom: 2px solid var(--primary-light); padding-bottom: 10px; }
+        h3 { color: var(--primary); }
+        
+        .wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+
+        .hero-section h1 {
+            text-align: left;
+            margin-top: 0;
+            padding-left: 10px;
+        }
+
+        .back-btn { text-decoration: none; color: var(--primary); font-weight: bold; }
+
+        .q-box {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            padding: 35px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .option-label {
+            display: flex;
+            align-items: center;
+            padding: 18px 25px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 1.15rem;
+            margin-top: 5px;
+        }
+
+        .option-label:hover { border-color: var(--primary); background: #f1f5f9; }
+        input[type="radio"] { margin-right: 12px; transform: scale(1.2); }
+
+        .progress-container {
+            background: #e2e8f0;
+            height: 8px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+
+        .progress-fill {
+            background: var(--primary);
+            height: 100%;
+            width: 0%;
+            border-radius: 4px;
+            transition: 0.4s ease;
+        }
+
+        .btn-submit {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 16px;
+            width: 100%;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper" id="quiz-page">
+    <div class="hero-section">
+        <a href="index.html" class="back-btn">← ହବ୍‌କୁ ଫେରିଯାଆନ୍ତୁ</a>
+        
+        <h1>ମ୍ୟୁଚୁଆଲ୍ ଫଣ୍ଡ୍ (Mutual Funds)</h1>
+        <h2>ସୂଚନା</h2>
+        <p>ମ୍ୟୁଚୁଆଲ୍ ଫଣ୍ଡ୍ ହେଉଛି ଏକ ଆର୍ଥିକ ମାଧ୍ୟମ ଯେଉଁଠାରେ ଅନେକ ନିବେଶକଙ୍କଠାରୁ ଅର୍ଥ ସଂଗ୍ରହ କରାଯାଇ ଷ୍ଟକ୍, ବଣ୍ଡ୍ ଏବଂ ଅନ୍ୟାନ୍ୟ ସମ୍ପତ୍ତିରେ ନିବେଶ କରାଯାଇଥାଏ। ଏହାକୁ ପେସାଦାର ଫଣ୍ଡ୍ ମ୍ୟାନେଜର୍‌ମାନେ ପରିଚାଳନା କରନ୍ତି, ଯେଉଁମାନେ ନିବେଶକଙ୍କ ପାଇଁ ଲାଭ କରିବାକୁ ଚେଷ୍ଟା କରନ୍ତି।</p>
+    </div>
+
+    <h2>ମ୍ୟୁଚୁଆଲ୍ ଫଣ୍ଡ୍ କିପରି କାମ କରେ?</h2>
+    <p>ଯେତେବେଳେ ଆପଣ ମ୍ୟୁଚୁଆଲ୍ ଫଣ୍ଡ୍‌ର ଏକ ୟୁନିଟ୍ କିଣନ୍ତି, ଆପଣ ଏହାର ପୋର୍ଟଫୋଲିଓର ଏକ ଅଂଶ କିଣୁଛନ୍ତି। ଆପଣଙ୍କ ୟୁନିଟ୍‌ର ମୂଲ୍ୟକୁ **ନେଟ୍ ଆସେଟ୍ ଭାଲ୍ୟୁ (NAV)** କୁହାଯାଏ। ଏହା ଛୋଟ ନିବେଶକମାନଙ୍କୁ ପେସାଦାର ଭାବରେ ପରିଚାଳିତ ଏବଂ ବିବିଧ ପୋର୍ଟଫୋଲିଓରେ ନିବେଶ କରିବାର ସୁଯୋଗ ଦେଇଥାଏ।</p>
+    
+    <h2>ମ୍ୟୁଚୁଆଲ୍ ଫଣ୍ଡ୍‌ର ମୁଖ୍ୟ ପ୍ରକାର</h2>
+    
+    <h3>ଇକ୍ୱିଟି ଫଣ୍ଡ୍ (Equity Funds)</h3>
+    <p>ଏଗୁଡ଼ିକ ମୁଖ୍ୟତଃ ଶେୟାର ବଜାରରେ ନିବେଶ କରନ୍ତି। ସମ୍ପତ୍ତି ବୃଦ୍ଧି କରିବା ଏହାର ମୁଖ୍ୟ ଲକ୍ଷ୍ୟ। ଦୀର୍ଘକାଳୀନ ନିବେଶକଙ୍କ ପାଇଁ ଏହା ଅତ୍ୟନ୍ତ ଉପଯୋଗୀ।</p>
+
+    <h3>ଡେବ୍ଟ ଫଣ୍ଡ୍ (Debt Funds)</h3>
+    <p>ଏଗୁଡ଼ିକ ସରକାରୀ ବଣ୍ଡ୍ ଏବଂ କର୍ପୋରେଟ୍ ଡିବେଞ୍ଚର୍ ଭଳି ସ୍ଥିର ଆୟକାରୀ ସମ୍ପତ୍ତିରେ ନିବେଶ କରନ୍ତି। ଏହା ଇକ୍ୱିଟି ଫଣ୍ଡ୍ ତୁଳନାରେ କମ୍ ବିପଦପୂର୍ଣ୍ଣ ଏବଂ ସ୍ଥିର ଆୟ ପ୍ରଦାନ କରିଥାଏ।</p>
+
+    <h3>ହାଇବ୍ରିଡ୍ ଫଣ୍ଡ୍ (Hybrid Funds)</h3>
+    <p>ନାମ ଅନୁସାରେ, ଏହି ଫଣ୍ଡଗୁଡ଼ିକ ବିପଦ ଏବଂ ଲାଭ ମଧ୍ୟରେ ସନ୍ତୁଳନ ରକ୍ଷା କରିବା ପାଇଁ ଉଭୟ ଇକ୍ୱିଟି ଏବଂ ଡେବ୍ଟରେ ନିବେଶ କରନ୍ତି।</p>
+
+    <h2>ନିବେଶର ମୁଖ୍ୟ ଲାଭ</h2>
+    
+    <h3>ପେସାଦାର ପରିଚାଳନା</h3>
+    <p>ଫଣ୍ଡ୍ ମ୍ୟାନେଜର୍ ଏବଂ ତାଙ୍କ ଟିମ୍ ବଜାର ଉପରେ ନଜର ରଖନ୍ତି ଏବଂ ଆପଣଙ୍କ ତରଫରୁ ନିବେଶ ସମ୍ବନ୍ଧୀୟ ନିଷ୍ପତ୍ତି ନିଅନ୍ତି।</p>
+
+    <h3>ବିବିଧତା (Diversification)</h3>
+    <p>ଗୋଟିଏ ଫଣ୍ଡରେ ନିବେଶ କରି ଆପଣ ଏକା ସାଙ୍ଗରେ ଅନେକ କମ୍ପାନୀର ଅଂଶୀଦାର ହୁଅନ୍ତି। ଯଦି ଗୋଟିଏ କମ୍ପାନୀ କ୍ଷତି ସହେ, ତେବେ ଆପଣଙ୍କ ସମ୍ପୂର୍ଣ୍ଣ ନିବେଶ ଉପରେ ଏହାର ପ୍ରଭାବ କମ୍ ପଡ଼େ।</p>
+
+    <h3>ତରଳତା (Liquidity)</h3>
+    <p>ଅଧିକାଂଶ ମ୍ୟୁଚୁଆଲ୍ ଫଣ୍ଡରେ ଆପଣ ଯେକୌଣସି କାର୍ଯ୍ୟ ଦିବସରେ ନିଜର ୟୁନିଟ୍ ବିକ୍ରି କରି ଟଙ୍କା ଫେରସ୍ତ ପାଇପାରିବେ (NAV ଅନୁସାରେ)।</p>
+
+    <h3>ଏସଆଇପି (SIP)</h3>
+    <p>ଏସଆଇପି ମାଧ୍ୟମରେ ଆପଣ ପ୍ରତି ମାସରେ ଏକ ନିଶ୍ଚିତ ରାଶି ନିବେଶ କରିପାରିବେ। ଏହା ନିୟମିତ ସଞ୍ଚୟ କରିବାର ଅଭ୍ୟାସ ଗଢ଼ିବାରେ ଏବଂ "ରୁପି କଷ୍ଟ ଆଭରେଜିଂ"ର ଲାଭ ଦେବାରେ ସାହାଯ୍ୟ କରେ।</p>
+
+    <div class="progress-container"><div class="progress-fill" id="p-bar"></div></div>
+    <label><b>ସାର୍ଟିଫିକେଟ୍ ପାଇଁ କୁଇଜ୍ ସମ୍ପୂର୍ଣ୍ଣ କରନ୍ତୁ</b></label>
+    
+    <input type="text" id="studentName" placeholder="ଆପଣଙ୍କ ନାମ ଲେଖନ୍ତୁ..." style="width:100%; padding:12px; margin: 8px 0 25px 0; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box;">
+
+    <form id="mutualFundQuiz">
+        <div class="q-box">
+            <span><b>୧. ମ୍ୟୁଚୁଆଲ୍ ଫଣ୍ଡ୍‌ରେ 'NAV' ର ସମ୍ପୂର୍ଣ୍ଣ ରୂପ କ’ଣ?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q1" value="correct" onclick="updateProgress()"> Net Asset Value (ନେଟ୍ ଆସେଟ୍ ଭାଲ୍ୟୁ)</label>
+                <label class="option-label"><input type="radio" name="q1" value="wrong" onclick="updateProgress()"> New Asset Venture</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>୨. ଏସଆଇପି (SIP) ର ମୁଖ୍ୟ ସୁବିଧା କ’ଣ?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q2" value="wrong" onclick="updateProgress()"> ଏହା ପ୍ରତିବର୍ଷ ୨୦% ରିଟର୍ଣ୍ଣର ଗ୍ୟାରେଣ୍ଟି ଦିଏ</label>
+                <label class="option-label"><input type="radio" name="q2" value="correct" onclick="updateProgress()"> ଏହା ନିୟମିତ ନିବେଶ ଏବଂ ରୁପି କଷ୍ଟ ଆଭରେଜିଂରେ ସାହାଯ୍ୟ କରେ</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>୩. କେଉଁ ପ୍ରକାରର ଫଣ୍ଡ୍‌ରେ ସବୁଠାରୁ ଅଧିକ ବିପଦ କିନ୍ତୁ ଅଧିକ ଲାଭ ମିଳିବାର ସମ୍ଭାବନା ଥାଏ?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q3" value="correct" onclick="updateProgress()"> ଇକ୍ୱିଟି ଫଣ୍ଡ୍ (Equity Funds)</label>
+                <label class="option-label"><input type="radio" name="q3" value="wrong" onclick="updateProgress()"> ଲିକ୍ୟୁଇଡ୍ ଡେବ୍ଟ ଫଣ୍ଡ୍</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>୪. ମ୍ୟୁଚୁଆଲ୍ ଫଣ୍ଡ୍‌ରେ ନିବେଶ ସମ୍ବନ୍ଧୀୟ ନିଷ୍ପତ୍ତି କିଏ ନିଅନ୍ତି?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q4" value="wrong" onclick="updateProgress()"> ବ୍ୟକ୍ତିଗତ ନିବେଶକ</label>
+                <label class="option-label"><input type="radio" name="q4" value="correct" onclick="updateProgress()"> ଫଣ୍ଡ୍ ମ୍ୟାନେଜର୍ (Fund Manager)</label>
+            </div>
+        </div>
+        
+        <button type="button" class="btn-submit" onclick="evaluateQuiz()">ସବମିଟ୍ କରନ୍ତୁ</button>
+    </form>
+</div>
+
+<script>
+    function updateProgress() {
+        const total = 4;
+        const checked = document.querySelectorAll('input[type="radio"]:checked').length;
+        document.getElementById('p-bar').style.width = (checked / total * 100) + "%";
+    }
+
+    function evaluateQuiz() {
+        const name = document.getElementById('studentName').value;
+        if (!name.trim()) { 
+            alert("ଦୟାକରି ପ୍ରଥମେ ଆପଣଙ୍କ ନାମ ଲେଖନ୍ତୁ!"); 
+            return; 
+        }
+
+        let score = 0;
+        const form = new FormData(document.getElementById('mutualFundQuiz'));
+        for (let value of form.values()) {
+            if (value === "correct") score++;
+        }
+
+        if (score >= 3) {
+            localStorage.setItem("certName", name);
+            localStorage.setItem("certDate", new Date().toLocaleDateString('or-IN'));
+            window.location.href = "certificate.html"; 
+        } else {
+            alert(`ଆପଣ ${score}/୪ ସ୍କୋର କରିଛନ୍ତି। ସାର୍ଟିଫିକେଟ୍ ପାଇଁ ଅତିକମରେ ୩ଟି ସଠିକ୍ ଉତ୍ତର ଆବଶ୍ୟକ।`);
+        }
+    }
+</script>
+
+</body>
+</html>

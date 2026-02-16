@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>आयु विमा मास्टरक्लास</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-light: #dbeafe;
+            --success: #059669;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --bg: #f8fafc;
+            --white: #ffffff;
+            --gold: #ca8a04;
+        }
+
+        body {
+            font-size: 18px; 
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: var(--text-main);
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(rgba(248, 250, 252, 0.85), rgba(248, 250, 252, 0.85)), 
+                        url('https://images.unsplash.com/photo-1556742044-3c52d6e88c62?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+
+        .hero-section h1 { text-align: left; margin-top: 0; color: var(--primary); }
+        .back-btn { text-decoration: none; color: var(--primary); font-weight: bold; display: inline-block; margin-bottom: 20px; }
+
+        h2 { color: var(--primary); border-bottom: 2px solid var(--primary-light); padding-bottom: 10px; margin-top: 40px; }
+        h3 { color: var(--text-main); margin-top: 25px; }
+
+        .q-box {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .option-label {
+            display: flex;
+            align-items: center;
+            padding: 15px 20px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: 0.2s;
+        }
+
+        .option-label:hover { border-color: var(--primary); background: #f1f5f9; }
+        
+        .progress-container {
+            background: #e2e8f0;
+            height: 12px;
+            border-radius: 6px;
+            margin: 30px 0;
+        }
+
+        .progress-fill {
+            background: var(--primary);
+            height: 100%;
+            width: 0%;
+            border-radius: 6px;
+            transition: 0.4s ease;
+        }
+
+        .btn-submit {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 18px;
+            width: 100%;
+            border-radius: 8px;
+            font-size: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="hero-section">
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> मुख्य पृष्ठावर जा</a>
+        <h1>आयु विमा (Life Insurance)</h1>
+        <h2>माहिती</h2>
+        <p>आयु विमा हा एक कायदेशीर करार आहे ज्यामध्ये तुम्ही मोठ्या सुरक्षा रकमेची खात्री करण्यासाठी प्रीमियम म्हणून छोटी रक्कम भरता. तुमच्या अकाली निधनाच्या बाबतीत विमा कंपनी तुमच्या कुटुंबाला आणि आश्रितांना ती मोठी रक्कम उपलब्ध करून देते.</p>
+    </div>
+
+    <h2>आयु विमा म्हणजे काय?</h2>
+    <p>विमा ही एक आर्थिक व्यवस्था आहे जी एखाद्या व्यक्तीकडून जोखीम विमा कंपनीकडे हस्तांतरित करून संभाव्य आर्थिक नुकसानीपासून संरक्षण प्रदान करते. नियमित प्रीमियम पेमेंटच्या बदल्यात, विमा कंपनी पॉलिसीच्या अटींनुसार नुकसान किंवा मृत्यूसाठी भरपाई देण्याचे वचन देते.</p>
+    
+    
+
+    <h2>आयु विम्याचा मुख्य उद्देश</h2>
+    <p>आयु विमा तुमच्या प्रियजनांचे आर्थिक संकटापासून रक्षण करतो. हे तुमच्या वारसांना एकरकमी पेमेंट प्रदान करते, ज्यामुळे कर्ज फेडण्यासाठी आणि राहणीमानाचा खर्च भागवण्यासाठी त्वरित आर्थिक सुरक्षा मिळते.</p>
+
+    <h2>आयु विम्याचे फायदे</h2>
+    <h3>१. आश्रितांसाठी आर्थिक संरक्षण</h3>
+    <p>पॉलिसीधारकाच्या मृत्यूनंतर लाभार्थ्यांना मिळणारी रक्कम दैनंदिन खर्च, मुलांचे शिक्षण किंवा लग्नासाठी वापरली जाऊ शकते.</p>
+
+    <h3>२. संपत्ती निर्मिती आणि बचत</h3>
+    <p>ULIP सारख्या योजना विमा संरक्षणासह गुंतवणुकीच्या संधी देतात, ज्यामुळे दीर्घकाळात संपत्ती वाढवण्यास मदत होते.</p>
+
+    <h3>३. कर सवलत (Tax Benefits)</h3>
+    <p>भरलेले प्रीमियम आयकर कायद्याच्या कलम 80C अंतर्गत सवलतीसाठी पात्र आहेत आणि मिळालेली रक्कम कलम 10(10D) अंतर्गत करमुक्त असते.</p>
+
+    <h2>क्विझ: तुमची प्रगती तपासा</h2>
+    <div class="progress-container"><div class="progress-fill" id="p-bar"></div></div>
+    <p><b>सूचना: प्रमाणपत्र मिळवण्यासाठी किमान ३ उत्तरे बरोबर असणे आवश्यक आहे.</b></p>
+    
+    <input type="text" id="studentName" placeholder="तुमचे पूर्ण नाव येथे टाका..." style="width:100%; padding:15px; margin-bottom: 25px; border: 2px solid #e2e8f0; border-radius: 8px;">
+
+    <form id="insuranceQuiz">
+        <div class="q-box">
+            <span><b>१. आयु विमा पॉलिसीमध्ये 'रायडर' (Rider) म्हणजे काय?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q1" value="correct" onclick="updateProgress()"> अतिरिक्त संरक्षणासाठी एक ऐच्छिक जोड (Add-on)</label>
+                <label class="option-label"><input type="radio" name="q1" value="wrong" onclick="updateProgress()"> पॉलिसी विकणारा एजंट</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>२. मृत्यू लाभ (Death Benefit) मिळवण्यासाठी कोणता दस्तऐवज सर्वात महत्त्वाचा आहे?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q2" value="wrong" onclick="updateProgress()"> रेशन कार्ड</label>
+                <label class="option-label"><input type="radio" name="q2" value="correct" onclick="updateProgress()"> मूळ मृत्यू प्रमाणपत्र (Original Death Certificate)</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>३. 'इन्शुरेबल इंटरेस्ट' म्हणजे काय?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q3" value="correct" onclick="updateProgress()"> विमा उतरवलेल्या व्यक्तीच्या मृत्येमुळे होणारे आर्थिक नुकसान</label>
+                <label class="option-label"><input type="radio" name="q3" value="wrong" onclick="updateProgress()"> बँक खात्यावर मिळणारे व्याज</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>४. अर्जात खोटी माहिती दिल्यास काय होऊ शकते?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q4" value="wrong" onclick="updateProgress()"> प्रीमियम कमी होतो</label>
+                <label class="option-label"><input type="radio" name="q4" value="correct" onclick="updateProgress()"> क्लेम नाकारला जाऊ शकतो</label>
+            </div>
+        </div>
+        
+        <button type="button" class="btn-submit" onclick="evaluateQuiz()">सबमिट करा</button>
+    </form>
+</div>
+
+<script>
+    function updateProgress() {
+        const total = 4;
+        const checked = document.querySelectorAll('input[type="radio"]:checked').length;
+        document.getElementById('p-bar').style.width = (checked / total * 100) + "%";
+    }
+
+    function evaluateQuiz() {
+        const name = document.getElementById('studentName').value;
+        if (!name.trim()) { 
+            alert("कृपया आधी तुमचे नाव टाका!"); 
+            return; 
+        }
+
+        let score = 0;
+        const form = new FormData(document.getElementById('insuranceQuiz'));
+        for (let value of form.values()) {
+            if (value === "correct") score++;
+        }
+
+        if (score >= 3) {
+            localStorage.setItem("certName", name);
+            localStorage.setItem("certDate", new Date().toLocaleDateString('mr-IN'));
+            alert("अभिनंदन! तुम्ही यशस्वी झाला आहात. तुमचे प्रमाणपत्र डाउनलोड होत आहे...");
+            window.location.href = "certificate.html"; 
+        } else {
+            alert(`तुमचा स्कोर: ${score}/4. प्रमाणपत्र मिळवण्यासाठी किमान ३ उत्तरे बरोबर हवीत. पुन्हा प्रयत्न करा!`);
+        }
+    }
+</script>
+
+</body>
+</html>

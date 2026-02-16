@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Insurance Masterclass</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-light: #dbeafe;
+            --success: #059669;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --bg: #f8fafc;
+            --white: #ffffff;
+            --gold: #ca8a04;
+        }
+
+        body {
+    font-size: 18px; 
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: var(--text-main);
+    line-height: 1.8;
+    margin: 0;
+    padding: 20px;
+
+    /* LIGHT BACKGROUND IMAGE SETUP */
+    background: 
+        linear-gradient(rgba(248, 250, 252, 0.85), rgba(248, 250, 252, 0.85)), 
+        url('https://images.unsplash.com/photo-1556742044-3c52d6e88c62?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Keeps background still while scrolling */
+}
+
+p {
+    font-size: 1.1rem; /* This makes all paragraph text slightly bigger */
+    margin-bottom: 1.5rem;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+        
+
+        .wrapper {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+
+        .hero-section h1 {
+    text-align: left;
+    margin-top: 0;
+    padding-left: 10px;
+}
+
+        .chapter-content {
+            background: var(--primary-light);
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 6px solid var(--primary);
+            margin-bottom: 30px;
+        }
+
+        /* Quiz UI */
+        /* This makes the question container larger */
+.q-box {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    padding: 35px;         /* Increased from 20px/25px to 35px */
+    border-radius: 12px;
+    margin-bottom: 30px;
+    width: 100%;           /* Ensures it uses the full width of the wrapper */
+    box-sizing: border-box; /* Prevents padding from breaking the width */
+}
+
+/* This makes the clickable answer choices taller and wider */
+.option-label {
+    display: flex;
+    align-items: center;
+    padding: 18px 25px;    /* More space inside the button */
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 1.15rem;     /* Matches your bigger paragraph text */
+    margin-top: 5px;
+}
+.wrapper {
+    max-width: 900px; /* If this is too small, everything inside looks squeezed */
+    margin: 0 auto;
+    padding: 40px;
+}
+
+        .option-label:hover { border-color: var(--primary); background: #f1f5f9; }
+        input[type="radio"] { margin-right: 12px; transform: scale(1.2); }
+
+        .progress-container {
+            background: #e2e8f0;
+            height: 8px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+
+        .progress-fill {
+            background: var(--primary);
+            height: 100%;
+            width: 0%;
+            border-radius: 4px;
+            transition: 0.4s ease;
+        }
+
+        .btn-submit {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 16px;
+            width: 100%;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
+        }
+        
+
+
+        
+    </style>
+</head>
+<body>
+    
+
+<div class="wrapper" id="quiz-page">
+    <div class="hero-section">
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Hub</a>
+          
+       
+        <h1>Life Insurance</h1>
+<h2>Information</h2>
+        <p>Life insurance is a legal contract where you pay a small sum as a premium for ensuring a large protective sum. 
+            The insurer will make the large sum available to your family and dependents in the case of your untimely demise. Usually, the life insurance is available for a limited period.</p>
+    
+    </div>
+
+    
+        <h2>What is Life insurance?</h2>
+        <p>Insurance is a financial arrangement that provides protection against potential financial losses by transferring risk from an individual or entity to an insurance company. In exchange for regular premium payments, the insurer commits to compensating the insured for specified losses, damages, illnesses, or death, depending on the terms of the policy. This mechanism ensures that individuals and businesses can manage uncertainties and maintain financial stability in the face of unforeseen events.</p>
+        <p>Life insurance is a contract between an individual and an insurance company, where the insurer agrees to pay a designated beneficiary a sum of money upon the death of the insured person or after a set period. This financial tool is essential for ensuring that one's family remains financially secure even in one's absence.</p>
+    </div>
+    <div class="wrapper" id="quiz-page">
+    <div class="hero-section">
+    <h2> Main purpose of life insurance</h2>
+    <p>Life insurance protects your loved ones from the potentially devastating financial impact of losing you. It provides your beneficiaries with a lump-sum payment upon your death, offering immediate financial security to help pay off debts, handle living expenses and cover medical or final expenses.</p>
+    </div>
+    <h2>Benifits of life insurance</h2>
+    <h3>Financial Protection for Dependents</h3>
+    <p>The primary benefit of life insurance is the financial security it offers to the policyholder's dependents. In the event of the policyholder's untimely demise, the beneficiaries receive a lump sum payment, known as the death benefit. This amount can be utilised to cover daily living expenses, repay outstanding debts, or fund future financial goals like children's education or marriage.</p>
+        <h3>Wealth Creation and Savings</h3>
+        <p>Certain life insurance plans, such as endowment policies and unit-linked insurance plans (ULIPs), combine insurance coverage with investment opportunities. These plans not only provide a safety net for the family but also help in wealth accumulation over time.</p>
+        <h3>Tax Benefits</h3>
+        <p>nvesting in a life insurance plan offers tax advantages under the prevailing laws. Premiums paid towards life insurance policies are eligible for deductions under Section 80C of the Income Tax Act, 1961, up to a specified limit. Additionally, the death benefit received by the beneficiaries is exempt from taxation under Section 10(10D), subject to certain conditions.</p>
+        <h3>Loan Facility Against Policy</h3>
+        <p>Life insurance policies can serve as collateral for loans. Policyholders can borrow against the surrender value of their policies in times of financial need, ensuring liquidity without compromising the insurance cover. This feature provides a safety net during emergencies, allowing access to funds without the need to liquidate other assets.
+        </p>
+        <h3>Riders for Enhanced Protection</h3>
+        <p>To cater to diverse needs, insurers offer riders—additional provisions that can be added to a base life insurance policy for extra coverage. Common life insurance riders include critical illness cover, accidental death benefit, and waiver of premium. These riders enhance the policy's scope, providing comprehensive protection against various risks.</p>
+        <h3>Retirement Planning</h3>
+        <p>Life insurance plans can be instrumental in retirement planning. Policies like annuity plans provide regular income streams post-retirement, ensuring financial independence during the golden years. By investing in such plans, individuals can secure a steady income flow, maintain their lifestyle and meet medical or other expenses without financial strain.</p>
+        <h3>Peace of Mind</h3>
+        <p>Knowing that one's family is financially protected brings immense peace of mind. Life insurance ensures that, in the event of unforeseen circumstances, loved ones are not burdened with financial hardships. This assurance allows individuals to focus on their personal and professional lives without constant worry about the future.</p>
+        <h2>Choosing the Right Life Insurance Plan
+        </h2>
+        <h3>Assessment of Financial Goals</h3>
+        <p>Determine your financial objectives, such as children's education, marriage, purchasing a home, or retirement planning. Aligning these goals with the features of a life insurance plan ensures that the policy serves its intended purpose effectively.
+
+        </p>
+        <h3>Evaluation of Coverage Needs</h3>
+        <p>Analyze your family's financial requirements, existing liabilities, and future aspirations to decide on an adequate sum assured. This evaluation ensures that, in your absence, your family can maintain their standard of living and fulfil their dreams.
+
+        </p>
+        <h3>Comparison of Policy Options</h3>
+        <p>With a plethora of life insurance plans available, it's essential to compare different policies based on factors like premium amounts, policy tenure, benefits offered and claim settlement ratios. Using a life insurance calculator can aid in estimating the required coverage and premium outflow, facilitating informed decision-making.</p>
+        <h3>Consideration of Policy Tenure</h3>
+        <p>Choose a policy term that aligns with your financial goals and the time frame within which you anticipate achieving them. For instance, if you're planning for your child's higher education in 15 years, ensure that the policy matures around that time to provide the necessary funds.</p>
+        <h3>Inclusion of Relevant Riders
+        </h3>
+        <p>Enhance your policy's coverage by adding riders that address specific risks pertinent to your life situation. For example, if there's a family history of critical illnesses, opting for a critical illness rider would be prudent.</p>
+
+        </div>
+    <div class="progress-container"><div class="progress-fill" id="p-bar"></div></div>
+<label><b>Any three ans correct and get certificate</b></label>
+    
+    <input type="text" id="studentName" placeholder="Enter your name..." style="width:100%; padding:12px; margin: 8px 0 25px 0; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box;">
+
+    <form id="insuranceQuiz">
+        <div class="q-box">
+            <span><b>1. What is a 'Rider' in a Life Insurance policy?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q1" value="correct" onclick="updateProgress()"> An optional add-on for extra protection</label>
+                <label class="option-label"><input type="radio" name="q1" value="wrong" onclick="updateProgress()"> The person who sells the policy</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>2. Which document is required for the beneficiary to claim the death benefit?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q2" value="wrong" onclick="updateProgress()"> A bank statement</label>
+                <label class="option-label"><input type="radio" name="q2" value="correct" onclick="updateProgress()"> Original Death Certificate</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>3. What is 'Insurable Interest'?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q3" value="correct" onclick="updateProgress()"> A financial loss if the insured person dies</label>
+                <label class="option-label"><input type="radio" name="q3" value="wrong" onclick="updateProgress()"> The interest rate on your savings</label>
+            </div>
+        </div>
+
+        <div class="q-box">
+            <span><b>4. What happens if you provide false medical info during application?</b></span>
+            <div class="option-container">
+                <label class="option-label"><input type="radio" name="q4" value="wrong" onclick="updateProgress()"> The company gives you a discount</label>
+                <label class="option-label"><input type="radio" name="q4" value="correct" onclick="updateProgress()"> The claim can be rejected (Utmost Good Faith)</label>
+            </div>
+        </div>
+        
+        <button type="button" class="btn-submit" onclick="evaluateQuiz()">Submit</button>
+    </form>
+</div>
+
+
+
+<script>
+    function updateProgress() {
+        const total = 4;
+        const checked = document.querySelectorAll('input[type="radio"]:checked').length;
+        document.getElementById('p-bar').style.width = (checked / total * 100) + "%";
+    }
+
+    function evaluateQuiz() {
+    const name = document.getElementById('studentName').value;
+    if (!name.trim()) { 
+        alert("Please enter your name first!"); 
+        return; 
+    }
+
+    let score = 0;
+    const form = new FormData(document.getElementById('insuranceQuiz'));
+    for (let value of form.values()) {
+        if (value === "correct") score++;
+    }
+
+    if (score >= 3) {
+        // 1. Save the name and current date to localStorage
+        localStorage.setItem("certName", name);
+        localStorage.setItem("certDate", new Date().toLocaleDateString());
+
+        // 2. Open the certificate file
+        window.location.href = "certificate.html"; 
+    } else {
+        alert(`You scored ${score}/4. You need at least 3 correct answers to get the certificate.`);
+    }
+}
+</script>
+
+</body>
+</html>
